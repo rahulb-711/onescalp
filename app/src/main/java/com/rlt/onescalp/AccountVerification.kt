@@ -1,16 +1,22 @@
 package com.rlt.onescalp
 
+import android.content.Intent
 import android.os.Bundle
-import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
-import androidx.core.view.ViewCompat
-import androidx.core.view.WindowInsetsCompat
+import com.rlt.onescalp.databinding.ActivityAccountVerificationBinding
 
 class AccountVerification : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        enableEdgeToEdge()
-        setContentView(R.layout.activity_account_verification)
+        lateinit var binding: ActivityAccountVerificationBinding
+        binding = ActivityAccountVerificationBinding.inflate(layoutInflater)
+        setContentView(binding.root)
+        binding.layoutHeader.txtHeaderTitle.text = "Account Verification"
+        binding.btnProceed.setOnClickListener {
+            val intent = Intent(this, SetPassword::class.java)
+            startActivity(intent)
+        }
+
 
     }
 }

@@ -18,7 +18,7 @@ class SplashActivity : AppCompatActivity() {
 
         // Professional 2-second delay using Coroutines
         lifecycleScope.launch {
-            delay(3000) // 2000 milliseconds = 2 seconds
+            delay(1000) // 2000 milliseconds = 2 seconds
 
             // Navigate to Sign_up1
             val intent = Intent(this@SplashActivity, SignUpActivity::class.java)

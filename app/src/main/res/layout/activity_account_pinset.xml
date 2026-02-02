@@ -2,72 +2,54 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/black"
     android:orientation="vertical"
+
     android:padding="24dp"
-    android:weightSum="10"
-    tools:context=".AccountuccessfullyCreated">
+    tools:context=".AccountPINset">
 
-    <LinearLayout
+    <ImageView
+        android:id="@+id/imageView5"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_weight="2"
+        android:layout_marginTop="280dp"
+        app:srcCompat="@drawable/edit_icon" />
+
+    <com.rlt.onescalp.controls.CTextview
+        android:layout_width="match_parent"
+        android:layout_marginTop="20dp"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal|bottom"
+        android:text="Account PIN set"
+        android:lineHeight="24dp"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        app:fontType="semibold" />
+
+    <com.rlt.onescalp.controls.CTextview
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:gravity="center_horizontal|bottom"
+        android:text="You can skip logging in to OneScalp on this \ndevice using this PIN now!"
+        android:textColor="@color/grey_one"
+        android:textSize="14sp"
+        app:fontType="medium" />
+    <com.rlt.onescalp.controls.CTextview
+        android:id="@+id/btn_done"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="238dp"
+        android:background="@drawable/blue_button"
+        android:clickable="true"
         android:gravity="center"
-        android:layout_marginTop="210dp"
-        android:orientation="vertical">
-
-        <ImageView
-            android:id="@+id/img_success"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:contentDescription="Success Icon"
-            app:srcCompat="@drawable/edit_icon" />
-
-        <com.rlt.onescalp.controls.CTextview
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="24dp"
-            android:gravity="center"
-            android:text="Account Successfully Created"
-            android:textColor="@color/white"
-            android:textSize="20sp"
-            app:fontType="semibold" />
-
-        <com.rlt.onescalp.controls.CTextview
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:gravity="center"
-            android:text="You can skip logging in to OneScalp on this device using this PIN now!"
-            android:textColor="@color/grey_one"
-            android:textSize="15sp"
-            app:fontType="medium" />
-    </LinearLayout>
-
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_weight="1"
-        android:layout_marginTop="150dp"
-        android:gravity="bottom">
-
-        <com.rlt.onescalp.controls.CTextview
-            android:id="@+id/btn_done"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:paddingVertical="10dp"
-            android:layout_marginHorizontal="20dp"
-            android:background="@drawable/blue_button"
-            android:clickable="true"
-            android:focusable="true"
-            android:gravity="center"
-            android:text="Done"
-            android:textColor="@color/white"
-            android:textSize="18sp"
-            app:fontType="semibold" />
-    </LinearLayout>
+        android:paddingVertical="10dp"
+        android:lineHeight="22dp"
+        android:text="Done"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        app:fontType="semibold" />
 
 </LinearLayout>

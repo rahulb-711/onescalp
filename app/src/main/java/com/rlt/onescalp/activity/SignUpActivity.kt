@@ -14,6 +14,7 @@ class SignUpActivity : AppCompatActivity() {
         binding.btnEmail.setOnClickListener {
             val intent = Intent(this, CreateYourAccount::class.java)
             startActivity(intent)
+
         }
     }
 }

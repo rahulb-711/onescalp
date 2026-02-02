@@ -15,4 +15,6 @@
     <color name="grey_one">#BABABA</color>
     <color name="blue_one">#3B6CFF</color>
     <color name="gray_two">#7A7A7A</color>
+    <color name="blue_two">#0E1A3D</color>
+    <color name="status_bar">#E6E0E9</color>
 </resources>

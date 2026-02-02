@@ -20,7 +20,7 @@
 
     <com.rlt.onescalp.controls.CTextview
         android:layout_width="match_parent"
-        android:layout_marginTop="23dp"
+        android:layout_marginTop="20dp"
         android:layout_height="wrap_content"
         android:gravity="center_horizontal|bottom"
         android:text="Account Successfully Created"
@@ -31,7 +31,7 @@
     <com.rlt.onescalp.controls.CTextview
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="20dp"
+        android:layout_marginTop="12dp"
         android:gravity="center_horizontal|bottom"
         android:text="Start scalping Crypto Futures seamlessly!"
         android:textColor="@color/grey_one"
@@ -47,9 +47,11 @@
         android:clickable="true"
         android:gravity="center"
         android:paddingVertical="10dp"
+        android:lineHeight="22dp"
         android:text="Done"
-        android:textColor="@color/grey_one"
-        android:textSize="18sp"
+        android:textColor="@color/white"
+        android:textSize="16sp"
         app:fontType="semibold" />
+
 
 </LinearLayout>

@@ -1,87 +1,111 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="#000000"
-    android:orientation="vertical"
-    android:padding="24dp"
-    android:weightSum="10"
-    tools:context=".activity.CreateYourAccount">
-
-        <com.rlt.onescalp.controls.CTextview
-            android:layout_width="match_parent"
-            android:layout_height="0dp"
-            android:layout_weight="2"
-            android:gravity="center_horizontal|bottom"
-            android:paddingBottom="24dp"
-            android:text="Create your Account"
-            android:textColor="@color/white"
-            android:textSize="24sp"
-            app:fontType="bold" />
+    android:fillViewport="true">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_weight="2"
-        android:orientation="vertical">
+        android:orientation="vertical"
+        tools:context=".activity.CreateYourAccount">
 
-        <com.rlt.onescalp.controls.CTextview
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="E-Mail/Phone Number"
-            android:textColor="@color/gray_two"
-            android:textSize="14sp"
-            app:fontType="medium" />
+        <include
+            android:id="@+id/layout_header"
+            layout="@layout/layout_header" />
 
-        <com.rlt.onescalp.controls.CEditText
-            android:id="@+id/et_input"
+        <LinearLayout
+            android:id="@+id/login_ornot"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:background="@drawable/bg_edittext"
-            android:paddingHorizontal="16dp"
-            android:paddingVertical="10dp"
-            android:textColor="@color/white"
-            android:textSize="18sp"
-            app:fontType="medium" />
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:weightSum="1">
 
-        <com.rlt.onescalp.controls.CTextview
-            android:id="@+id/btn_proceed"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="32dp"
-            android:background="@drawable/button_border"
-            android:clickable="true"
-            android:gravity="center"
-            android:paddingVertical="10dp"
-            android:text="Proceed"
-            android:textColor="@color/grey_one"
-            android:textSize="18sp"
-            app:fontType="semibold" />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
 
-        <com.rlt.onescalp.controls.CTextview
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
-            android:gravity="center"
-            android:text="By proceeding, you agree to our Terms of Service and Privacy Policy."
-            android:textColor="@color/gray_two"
-            android:textSize="12sp"
-            app:fontType="regular" />
+                <com.rlt.onescalp.controls.CTextview
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="E-Mail/Phone Number"
+                    android:textColor="@color/gray_two"
+                    android:textSize="12sp"
+                    app:fontType="medium" />
+
+                <com.rlt.onescalp.controls.CEditText
+                    android:id="@+id/et_input"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/bg_edittext"
+                    android:paddingHorizontal="16dp"
+                    android:paddingVertical="10dp"
+                    android:textColor="@color/white"
+                    android:textSize="16sp"
+                    app:fontType="semibold" />
+
+                <com.rlt.onescalp.controls.CTextview
+                    android:id="@+id/btn_proceed"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="32dp"
+                    android:background="@drawable/button_border"
+                    android:clickable="true"
+                    android:gravity="center"
+                    android:paddingVertical="10dp"
+                    android:text="Proceed"
+                    android:textColor="@color/grey_one"
+                    android:textSize="16sp"
+                    app:fontType="semibold" />
+
+                <com.rlt.onescalp.controls.CTextview
+                    android:id="@+id/txtAgreement"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:lineHeight="16dp"
+                    android:text="By proceeding, you agree to our Terms of Service and Privacy Policy."
+                    android:textColor="@color/gray_two"
+                    android:textSize="12sp"
+                    app:fontType="medium" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="50dp"
+                android:orientation="horizontal"
+                android:padding="10dp"
+                >
+
+                <com.rlt.onescalp.controls.CTextview
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Already have an account? "
+                    android:textColor="@color/gray_two"
+                    android:textSize="12sp"
+                    app:fontType="medium" />
+
+                <com.rlt.onescalp.controls.CTextview
+                    android:id="@+id/txt_login"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Log In"
+                    android:textColor="#4D88FF"
+                    android:textSize="12sp"
+                    app:fontType="semibold" />
+            </LinearLayout>
+
+        </LinearLayout>
     </LinearLayout>
-
-    <com.rlt.onescalp.controls.CTextview
-        android:id="@+id/txt_login_footer"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:paddingVertical="10dp"
-        android:layout_marginBottom="16dp"
-        android:gravity="center_horizontal"
-        android:text="Already have an account? Log In"
-        android:textColor="@color/grey_one"
-        android:textSize="14sp"
-        app:fontType="medium" />
-
-</LinearLayout>
+</ScrollView>
